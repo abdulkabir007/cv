@@ -286,10 +286,19 @@
             background: white;
             color: var(--primary);
             border: 1px solid var(--primary);
-            margin-left: 15px;
         }
         
         .btn-secondary:hover {
+            background: var(--light);
+        }
+		
+		.btn-portfolio {
+            background: white;
+            color: var(--success);
+            border: 1px solid var(--success);
+        }
+        
+        .btn-portfolio:hover {
             background: var(--light);
         }
         
@@ -367,6 +376,10 @@
             .skills-grid {
                 grid-template-columns: 1fr;
             }
+			
+			.btn-portfolio {
+				margin-left: 0px;
+			}
         }
     </style>
 	<!-- Google tag (gtag.js) -->
@@ -423,6 +436,13 @@
 					 'value': 1
 				   });">
                     <i class="fas fa-eye"></i> View Online
+                </a>
+				<a href="https://abdulkabir007.github.io/portfolio/" class="btn btn-portfolio" target="_blank" onclick="gtag('event', 'cv_view_portfolio', {
+					 'event_category': 'CV',
+					 'event_label': 'Portfolio',
+					 'value': 1
+				   });">
+                    <i class="fas fa-eye"></i> Portfolio
                 </a>
             </div>
 			
@@ -542,4 +562,3 @@
 </body>
 
 </html>
-
